@@ -1,0 +1,28 @@
+uuid: 5a411f65-5df0-423c-b0eb-9b9eb6ab33fd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.page.field_cuerpo3
+    - node.type.page
+  module:
+    - text
+    - user
+id: node.page.default
+targetEntityType: node
+bundle: page
+mode: default
+content:
+  field_cuerpo3:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

@@ -1,0 +1,21 @@
+uuid: 86c9a913-3354-40b7-9c24-ebf11f131e3b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_con_revisiones
+    - node.type.proyecto
+id: node.proyecto.field_con_revisiones
+field_name: field_con_revisiones
+entity_type: node
+bundle: proyecto
+label: 'Con revisiones'
+description: 'Marca si el proyecto está sujeto a revisiones periódicas.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

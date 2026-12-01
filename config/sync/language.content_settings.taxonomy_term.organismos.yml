@@ -1,0 +1,11 @@
+uuid: 3e848f8d-0ffd-4f5e-8345-85a1ad73ced1
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.organismos
+id: taxonomy_term.organismos
+target_entity_type_id: taxonomy_term
+target_bundle: organismos
+default_langcode: site_default
+language_alterable: false

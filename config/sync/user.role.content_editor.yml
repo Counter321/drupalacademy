@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - node.type.article
     - taxonomy.vocabulary.tags
   module:
     - contextual
@@ -25,6 +26,7 @@ permissions:
   - 'access files overview'
   - 'access navigation'
   - 'administer url aliases'
+  - 'create article content'
   - 'create terms in tags'
   - 'create url aliases'
   - 'delete own files'

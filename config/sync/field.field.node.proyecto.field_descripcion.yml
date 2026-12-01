@@ -1,0 +1,22 @@
+uuid: 8e652706-f543-42c2-b8b9-af091b561195
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_descripcion
+    - node.type.proyecto
+  module:
+    - text
+id: node.proyecto.field_descripcion
+field_name: field_descripcion
+entity_type: node
+bundle: proyecto
+label: Descripción
+description: 'Describe brevemente el objetivo y el alcance del proyecto.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long
