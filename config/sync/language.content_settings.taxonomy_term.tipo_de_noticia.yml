@@ -1,0 +1,18 @@
+uuid: 538c33ab-f19e-4f80-99d1-c8def7f96177
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo_de_noticia
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: taxonomy_term.tipo_de_noticia
+target_entity_type_id: taxonomy_term
+target_bundle: tipo_de_noticia
+default_langcode: site_default
+language_alterable: false

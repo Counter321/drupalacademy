@@ -1,0 +1,31 @@
+uuid: 4a4ae2f3-6b15-4c1c-ab60-aac31e3f93d7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_evolucion
+    - node.type.programa
+    - paragraphs.paragraphs_type.evolucion
+  module:
+    - entity_reference_revisions
+id: node.programa.field_evolucion
+field_name: field_evolucion
+entity_type: node
+bundle: programa
+label: Evolución
+description: 'Añade una entrada por cada medición, con su fecha y su valor.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      evolucion: evolucion
+    negate: 0
+    target_bundles_drag_drop:
+      evolucion:
+        weight: 2
+        enabled: true
+field_type: entity_reference_revisions

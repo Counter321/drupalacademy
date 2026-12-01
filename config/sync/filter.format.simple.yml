@@ -1,0 +1,23 @@
+uuid: f720806e-b23d-434a-872c-89f6f0b870c1
+langcode: en
+status: true
+dependencies: {  }
+name: Simple
+format: simple
+weight: 0
+filters:
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: true
+    weight: -10
+    settings:
+      allowed_html: '<br> <p> <h2> <h3> <h4> <h5> <h6> <strong> <em> <u> <s> <ul type> <ol type reversed start> <li>'
+      filter_html_help: true
+      filter_html_nofollow: false
+  filter_htmlcorrector:
+    id: filter_htmlcorrector
+    provider: filter
+    status: true
+    weight: 10
+    settings: {  }

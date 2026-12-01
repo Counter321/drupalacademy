@@ -1,0 +1,18 @@
+uuid: 089912f4-4404-4e42-876b-f13a6b9fc743
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo_de_recurso_didactico
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: taxonomy_term.tipo_de_recurso_didactico
+target_entity_type_id: taxonomy_term
+target_bundle: tipo_de_recurso_didactico
+default_langcode: site_default
+language_alterable: false

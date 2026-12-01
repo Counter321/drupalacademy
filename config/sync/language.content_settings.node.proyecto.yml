@@ -1,0 +1,11 @@
+uuid: d79b1d81-2cad-4276-ba9f-f8e2684d2d0a
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.proyecto
+id: node.proyecto
+target_entity_type_id: node
+target_bundle: proyecto
+default_langcode: site_default
+language_alterable: false

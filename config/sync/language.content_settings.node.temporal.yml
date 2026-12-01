@@ -1,0 +1,11 @@
+uuid: 9d1709b3-3d80-4440-aa00-427a22680c5b
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.temporal
+id: node.temporal
+target_entity_type_id: node
+target_bundle: temporal
+default_langcode: site_default
+language_alterable: false

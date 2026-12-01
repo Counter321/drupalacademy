@@ -1,0 +1,21 @@
+uuid: ed93cef9-322f-4eda-947e-97fdf4438ceb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fecha_fin
+    - node.type.programa
+  module:
+    - datetime
+id: node.programa.field_fecha_fin
+field_name: field_fecha_fin
+entity_type: node
+bundle: programa
+label: 'Fecha fin '
+description: 'Fecha prevista de finalización del proyecto.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

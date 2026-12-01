@@ -1,0 +1,24 @@
+uuid: 5c994278-409a-47a2-8bb3-859d723d1361
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cuerpo3
+    - node.type.page
+  module:
+    - text
+id: node.page.field_cuerpo3
+field_name: field_cuerpo3
+entity_type: node
+bundle: page
+label: Cuerpo
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

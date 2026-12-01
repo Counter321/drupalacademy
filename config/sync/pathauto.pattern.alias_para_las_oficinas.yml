@@ -1,0 +1,23 @@
+uuid: c32b925c-29c6-4a72-b2d0-b89514ec84c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.oficina
+  module:
+    - node
+id: alias_para_las_oficinas
+label: 'Alias para las oficinas'
+type: 'canonical_entities:node'
+pattern: '/oficina/[node:title]'
+selection_criteria:
+  82afe6d3-1285-4646-a79a-08dc0358bd87:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      oficina: oficina
+selection_logic: and
+weight: -5
+relationships: {  }

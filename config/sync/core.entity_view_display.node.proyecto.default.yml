@@ -1,0 +1,147 @@
+uuid: a2141456-3001-4a7b-ae4d-bdea9270d102
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.proyecto.field_comentarios
+    - field.field.node.proyecto.field_con_revisiones
+    - field.field.node.proyecto.field_descripcion
+    - field.field.node.proyecto.field_en_curso
+    - field.field.node.proyecto.field_evolucion
+    - field.field.node.proyecto.field_fecha_fin
+    - field.field.node.proyecto.field_fecha_inicio
+    - field.field.node.proyecto.field_memoria
+    - field.field.node.proyecto.field_organismo
+    - node.type.proyecto
+  module:
+    - datetime
+    - entity_reference_revisions
+    - field_group
+    - file
+    - text
+    - user
+third_party_settings:
+  field_group:
+    group_datos_generales:
+      children:
+        - field_descripcion
+        - field_organismo
+      label: 'Datos generales'
+      parent_name: ''
+      region: content
+      weight: 20
+      format_type: details
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        open: false
+        description: ''
+        required_fields: false
+    group_fechas:
+      children:
+        - field_fecha_inicio
+        - field_fecha_fin
+      label: Fechas
+      parent_name: ''
+      region: content
+      weight: 20
+      format_type: details
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        open: false
+        description: ''
+        required_fields: false
+id: node.proyecto.default
+targetEntityType: node
+bundle: proyecto
+mode: default
+content:
+  field_comentarios:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  field_con_revisiones:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  field_descripcion:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_en_curso:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 112
+    region: content
+  field_evolucion:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 113
+    region: content
+  field_fecha_fin:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_fecha_inicio:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_memoria:
+    type: file_default
+    label: above
+    settings:
+      use_description_as_link_text: true
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_organismo:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true
