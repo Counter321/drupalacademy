@@ -1,0 +1,23 @@
+uuid: fad3bf38-f7f5-4acc-b904-0b873edd3d83
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.proyecto
+  module:
+    - node
+id: alias_para_los_proyectos
+label: 'Alias para los proyectos '
+type: 'canonical_entities:node'
+pattern: '/proyecto/[node:nid]'
+selection_criteria:
+  20731db6-05b8-49e2-83b3-0be078bb60f7:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      proyecto: proyecto
+selection_logic: and
+weight: -5
+relationships: {  }
